@@ -1,0 +1,26 @@
+[
+  {
+    "name": "aditya",
+    "role": "Frontend",
+    "techStack": "react.js",
+    "experience": "1"
+  },
+  {
+    "name": "rohan",
+    "role": "Backend",
+    "techStack": "next.js",
+    "experience": "4"
+  },
+  {
+    "name": "atharva",
+    "role": "Frontend",
+    "techStack": ".net",
+    "experience": "2"
+  },
+  {
+    "name": "aditya",
+    "role": "Frontend",
+    "techStack": "react",
+    "experience": "3"
+  }
+]
